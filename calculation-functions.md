@@ -1,5 +1,3 @@
-# Calculation Functions
-
 Each resource uses a `calculation_function` field to determine its value. This field defines the logic using one of the following structures:
 
 1.  **Direct Formula (String)**: A simple mathematical expression using global variables.
