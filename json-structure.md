@@ -1,5 +1,3 @@
-# JSON Structure
-
 The tool expects an input JSON file (e.g., `input.json`) with the following top-level structure:
 
 ```json

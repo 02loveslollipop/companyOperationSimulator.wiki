@@ -1,5 +1,3 @@
-# Randomization and Simulation
-
 The tool supports Monte Carlo-style simulation using the `$random(min, max, mean)` function within calculation formulas. This function leverages a skewed random generator (`SkewedRandomGenerator` class in `pkg/utils/`) for realistic variability.
 
 ## Usage in JSON

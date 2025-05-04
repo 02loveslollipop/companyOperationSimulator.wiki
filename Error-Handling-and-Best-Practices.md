@@ -1,5 +1,3 @@
-# Error Handling and Best Practices
-
 ## Error Handling
 
 The application includes error handling for common issues:

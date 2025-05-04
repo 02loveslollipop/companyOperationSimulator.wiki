@@ -1,6 +1,4 @@
-# Output Files
-
-Both the CLI tool and potentially future extensions generate output files summarizing the results of calculations or simulations.
+The CLI tool generate output files summarizing the results of calculations or simulations.
 
 ## Naming Convention
 

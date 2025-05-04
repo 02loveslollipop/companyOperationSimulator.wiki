@@ -1,5 +1,3 @@
-# Expression Language
-
 The `calculation_function` fields in the JSON use a simple expression language based on Python syntax.
 
 ## Supported Features

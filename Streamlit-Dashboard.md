@@ -1,5 +1,3 @@
-# Streamlit Dashboard
-
 The application includes an interactive web dashboard built with Streamlit (`app.py`).
 
 ## Running the Dashboard

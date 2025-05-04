@@ -1,5 +1,3 @@
-# Global Variables
-
 Global variables are defined in the `global` section of the input JSON. They are used throughout all calculations.
 
 ## Structure

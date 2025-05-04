@@ -1,5 +1,3 @@
-# CLI Usage
-
 The cost calculator provides a command-line interface (`cli.py`) for generating reports and running simulations.
 
 ## Installation

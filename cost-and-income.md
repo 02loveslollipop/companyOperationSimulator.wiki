@@ -1,5 +1,3 @@
-# Cost and Income Categories
-
 Costs and income are defined in the `cost` and `income` sections of the JSON, respectively. They share a similar structure.
 
 ## Cost Structure
