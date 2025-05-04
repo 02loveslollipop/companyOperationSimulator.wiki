@@ -1,4 +1,4 @@
-**Cost Calculator Wiki!**
+# **Cost Calculator Wiki!**
 
 This tool simulates and reports operational costs and income for transportation companies. It uses a structured JSON configuration to define business logic, cost/income resources, and simulation parameters. The tool provides both a CLI and a Streamlit dashboard for interactive analysis.
 
