@@ -1,6 +1,18 @@
 The application includes an interactive web dashboard built with Streamlit (`app.py`).
 
-## Running the Dashboard
+## Online Access
+
+The dashboard is available online at:
+```
+https://costsimulator.02loveslollipop.uk/
+```
+
+**Important notes about the online version:**
+* If the webpage isn't used for 15 minutes, the server will automatically shut off and your simulation will be lost
+* When accessing after server shutdown, the power-up process takes approximately 30-60 seconds
+* For professional use, longer simulations, or higher performance, it's recommended to run the dashboard locally as described below
+
+## Running the Dashboard Locally
 
 Ensure you have installed dependencies (`pip install -r requirements.txt`). Then run:
 
